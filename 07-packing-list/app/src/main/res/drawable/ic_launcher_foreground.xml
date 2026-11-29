@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A cream suitcase with a gold handle and clasp, inside the 66dp safe zone of the 108dp adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFC857"
+        android:pathData="M44,32 L64,32 L64,38 L60,38 L60,36 L48,36 L48,38 L44,38 Z" />
+    <path
+        android:fillColor="#FFF4EBD9"
+        android:pathData="M32,38 L76,38 L76,72 L32,72 Z" />
+    <path
+        android:fillColor="#FFFFC857"
+        android:pathData="M50,52 L58,52 L58,60 L50,60 Z" />
+    <path
+        android:fillColor="#FF16130F"
+        android:pathData="M32,47 L76,47 L76,49 L32,49 Z" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Packing List</string>
+    <string name="title">Weekend trip</string>
+    <string name="subtitle">Tap Add item to pack</string>
+    <string name="mode_before">BEFORE: plain list</string>
+    <string name="mode_before_detail">remember { mutableListOf() }</string>
+    <string name="mode_after">AFTER: observable list</string>
+    <string name="mode_after_detail">mutableStateListOf()</string>
+    <string name="trip_label">Trip name</string>
+    <string name="add_item">Add item</string>
+    <string name="tap_count">Taps: %1$d</string>
+    <string name="empty_hint">Nothing packed yet</string>
+</resources>
