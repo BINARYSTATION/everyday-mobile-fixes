@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quantity Field</string>
+    <string name="title">Tea box order</string>
+    <string name="subtitle">Whole number, 1 to 99</string>
+    <string name="mode_before">BEFORE: trust the text</string>
+    <string name="mode_before_detail">text.toInt()</string>
+    <string name="mode_after">AFTER: read it safely</string>
+    <string name="mode_after_detail">parseQuantity(text)</string>
+    <string name="quantity_label">Quantity</string>
+    <string name="quantity_hint">Whole number, 1 to 99</string>
+    <string name="error_empty">Enter a quantity</string>
+    <string name="error_not_a_number">Use digits only, like 3</string>
+    <string name="error_too_small">The minimum is 1</string>
+    <string name="error_too_big">The maximum is 99</string>
+    <string name="nothing_to_order">Nothing to order yet</string>
+    <string name="try_these">Try these inputs</string>
+    <plurals name="ordering_boxes">
+        <item quantity="one">Ordering %1$d box</item>
+        <item quantity="other">Ordering %1$d boxes</item>
+    </plurals>
+</resources>
