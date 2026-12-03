@@ -22,6 +22,7 @@ Some folders show a brand-new API in a small demo instead of a fix; the table sa
 | 06 | Spot the bug: an autosave runs every 5 s but always saves the first, empty text (LaunchedEffect, rememberUpdatedState) | Android (Jetpack Compose) | [06-draft-saver](06-draft-saver) |
 | 07 | Spot the bug: three taps on "Add item" fill the list but the screen stays empty (remember, mutableListOf, mutableStateListOf) | Android (Jetpack Compose) | [07-packing-list](07-packing-list) |
 | 08 | Test sheet: 12 inputs for one Quantity field; `text.toInt()` gets 2 right (7 crashes, 3 wrongly accepted), a safe parser gets 12 (KeyboardOptions, sealed result) | Android (Jetpack Compose) | [08-quantity-field](08-quantity-field) |
+| 09 | At 1 AM in India a bill due today says "Due tomorrow": days counted as millis / 86,400,000 are UTC days (Clock, LocalDate.now, ChronoUnit) | Android (Jetpack Compose) | [09-due-today](09-due-today) |
 
 ## Stack
 

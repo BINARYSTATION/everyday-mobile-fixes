@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A cream calendar page with a mint header bar and one marked day, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF1F4F8"
+        android:pathData="M34,38 L74,38 L74,74 L34,74 Z" />
+    <path
+        android:fillColor="#FF5FE0B5"
+        android:pathData="M34,38 L74,38 L74,48 L34,48 Z" />
+    <path
+        android:fillColor="#FFFF8A80"
+        android:pathData="M50,56 L58,56 L58,64 L50,64 Z" />
+</vector>

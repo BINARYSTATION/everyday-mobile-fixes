@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Due Today</string>
+    <string name="title">Bills</string>
+    <string name="clock_label">Demo clock, %1$s</string>
+    <string name="mode_before">BEFORE: days = millis / 86,400,000 (UTC)</string>
+    <string name="mode_after">AFTER: days on the phone\'s calendar</string>
+    <string name="due_on">Due %1$s</string>
+    <string name="status_today">Due today</string>
+    <string name="status_tomorrow">Due tomorrow</string>
+    <string name="status_in_days">Due in %1$d days</string>
+    <string name="status_overdue_one">Overdue by 1 day</string>
+    <string name="status_overdue_many">Overdue by %1$d days</string>
+    <string name="footer">Demo data. The clock is set by the chips, not the phone.</string>
+</resources>
