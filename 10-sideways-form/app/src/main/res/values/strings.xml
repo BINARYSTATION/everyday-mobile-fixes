@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sideways Form</string>
+    <string name="title">Delivery address</string>
+    <string name="subtitle">Type in both boxes, then turn the phone sideways.</string>
+    <string name="before_label">BEFORE: remember</string>
+    <string name="after_label">AFTER: rememberSaveable</string>
+    <string name="field_hint">House, street, landmark</string>
+    <string name="char_count">%1$d / %2$d</string>
+    <string name="footer">Demo data. Nothing is sent anywhere.</string>
+</resources>
