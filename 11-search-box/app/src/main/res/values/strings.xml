@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Search Box</string>
+    <string name="title">Find a dish</string>
+    <string name="subtitle">Type the same word in both boxes and watch the counters.</string>
+    <string name="before_label">BEFORE: search on every key</string>
+    <string name="after_label">AFTER: wait for a 300 ms pause</string>
+    <string name="field_hint">Try pizza</string>
+    <string name="searches_sent">Searches sent: %1$d</string>
+    <string name="no_results">No results yet</string>
+    <string name="footer">Demo data. The search server is a fake inside the app.</string>
+</resources>

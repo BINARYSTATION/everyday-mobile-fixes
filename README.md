@@ -24,6 +24,7 @@ Some folders show a brand-new API in a small demo instead of a fix; the table sa
 | 08 | Test sheet: 12 inputs for one Quantity field; `text.toInt()` gets 2 right (7 crashes, 3 wrongly accepted), a safe parser gets 12 (KeyboardOptions, sealed result) | Android (Jetpack Compose) | [08-quantity-field](08-quantity-field) |
 | 09 | At 1 AM in India a bill due today says "Due tomorrow": days counted as millis / 86,400,000 are UTC days (Clock, LocalDate.now, ChronoUnit) | Android (Jetpack Compose) | [09-due-today](09-due-today) |
 | 10 | Turn the phone sideways and a typed address is gone: `remember` keeps it in memory only, `rememberSaveable` brings it back (StateRestorationTester UI test) | Android (Jetpack Compose) | [10-sideways-form](10-sideways-form) |
+| 11 | Type "pizza" and the search box sends 5 searches (p, pi, piz, pizz, pizza); waiting for a 300 ms pause sends 1 (Flow debounce, distinctUntilChanged, mapLatest, UI test) | Android (Jetpack Compose) | [11-search-box](11-search-box) |
 
 ## Stack
 
