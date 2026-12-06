@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The cupcake logo in cream, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="30" android:translateY="30">
+        <path android:fillColor="#FFFFB68A" android:pathData="M21,5.5 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+        <path android:fillColor="#FFECE6F0" android:pathData="M9,22 C8,15 13,11 18,12 C20,7 28,7 30,12 C35,11 40,15 39,22 Z" />
+        <path android:fillColor="#FFECE6F0" android:pathData="M10,25 L38,25 L34,43 L14,43 Z" />
+    </group>
+</vector>

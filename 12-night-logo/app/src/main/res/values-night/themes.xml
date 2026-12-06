@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode window color. Keep it equal to Palette.Dark.background in Palette.kt. -->
+    <style name="Theme.NightLogo" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF141218</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The store logo as a designer might export it: one shape, filled with near-black #1C1B1F.
+     The fill is baked into the file, so it does not change with the phone theme.
+     Keep the color equal to EXPORTED_LOGO_FILL in LogoColors.kt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- cherry -->
+    <path
+        android:fillColor="#FF1C1B1F"
+        android:pathData="M21,5.5 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+    <!-- frosting -->
+    <path
+        android:fillColor="#FF1C1B1F"
+        android:pathData="M9,22 C8,15 13,11 18,12 C20,7 28,7 30,12 C35,11 40,15 39,22 Z" />
+    <!-- cup -->
+    <path
+        android:fillColor="#FF1C1B1F"
+        android:pathData="M10,25 L38,25 L34,43 L14,43 Z" />
+</vector>
