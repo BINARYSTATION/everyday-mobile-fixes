@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cart Count</string>
+    <string name="title">Your cart</string>
+    <string name="items_label">Items</string>
+    <string name="before_label">BEFORE: "$count items" in code</string>
+    <string name="after_label">AFTER: plurals resource</string>
+    <string name="footer">Demo app. The bug is recreated on purpose.</string>
+
+    <!-- English uses "other" for 0, so the empty cart has its own line. -->
+    <string name="cart_empty">Your cart is empty</string>
+
+    <plurals name="cart_items">
+        <item quantity="one">%d item in your cart</item>
+        <item quantity="other">%d items in your cart</item>
+    </plurals>
+</resources>

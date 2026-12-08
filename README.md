@@ -26,6 +26,7 @@ Some folders show a brand-new API in a small demo instead of a fix; the table sa
 | 10 | Turn the phone sideways and a typed address is gone: `remember` keeps it in memory only, `rememberSaveable` brings it back (StateRestorationTester UI test) | Android (Jetpack Compose) | [10-sideways-form](10-sideways-form) |
 | 11 | Type "pizza" and the search box sends 5 searches (p, pi, piz, pizz, pizza); waiting for a 300 ms pause sends 1 (Flow debounce, distinctUntilChanged, mapLatest, UI test) | Android (Jetpack Compose) | [11-search-box](11-search-box) |
 | 12 | In dark mode a logo with a baked-in near-black color vanishes (1.0 : 1) while the text next to it stays readable; a theme tint brings it back (13.9 : 1) (ColorFilter.tint, colorScheme.onSurface, contrast unit tests) | Android (Jetpack Compose) | [12-night-logo](12-night-logo) |
+| 13 | One item in the cart and the screen says "1 items in your cart": the word was glued on in code; a plurals resource says "1 item", and 0 gets "Your cart is empty" (pluralStringResource, unit tests, instrumented test) | Android (Jetpack Compose) | [13-cart-count](13-cart-count) |
 
 ## Stack
 
