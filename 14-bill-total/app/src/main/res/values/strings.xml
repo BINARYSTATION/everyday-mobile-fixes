@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bill Total</string>
+    <string name="title">Your order</string>
+    <string name="before_label">BEFORE: Double + "$" in code</string>
+    <string name="after_label">AFTER: BigDecimal + NumberFormat</string>
+    <string name="total_label">Total</string>
+    <string name="footer">Demo app. The bug is recreated on purpose. Prices are made up.</string>
+</resources>
