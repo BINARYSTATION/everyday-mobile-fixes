@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Day Order</string>
+    <string name="title">Walking plan</string>
+    <string name="days_label">Days in the plan</string>
+    <string name="before_label">BEFORE</string>
+    <string name="before_caption">sorted by title text</string>
+    <string name="after_label">AFTER</string>
+    <string name="after_caption">numeric collator</string>
+    <string name="footer">Demo app. The bug is recreated on purpose. The plan is made up.</string>
+</resources>
