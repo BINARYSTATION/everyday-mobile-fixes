@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pass Gate</string>
+    <string name="mode_before">BEFORE</string>
+    <string name="mode_after">AFTER</string>
+    <string name="gym_name">Maple Street Gym</string>
+    <string name="login_title">Log in</string>
+    <string name="name_label">Your name</string>
+    <string name="login_button">Log in</string>
+    <string name="home_title">My pass</string>
+    <string name="pass_kind">GYM PASS</string>
+    <string name="pass_number">PG-0427</string>
+    <string name="home_hint">Now press Back.</string>
+    <string name="footer">Demo app. No real account, no password. The bug is recreated on purpose.</string>
+</resources>
