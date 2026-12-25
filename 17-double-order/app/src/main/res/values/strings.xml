@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Double Order</string>
+    <string name="mode_no_guard">BEFORE</string>
+    <string name="mode_button_only">BUTTON</string>
+    <string name="mode_guarded">AFTER</string>
+    <string name="shop_name">Pretend Duck Shop</string>
+    <string name="basket_title">Your basket</string>
+    <string name="item_duck">1 rubber duck</string>
+    <string name="item_hat">1 tiny duck hat</string>
+    <string name="pay_button">Pay $%1$d</string>
+    <string name="paying">Paying…</string>
+    <string name="orders_title">Orders placed: %1$d</string>
+    <string name="orders_empty">No orders yet.</string>
+    <string name="order_row">Order %1$d</string>
+    <string name="order_items">1 duck, 1 hat</string>
+    <string name="price">$%1$d</string>
+    <string name="footer">Demo app. Pretend goods, pretend money. The problem is recreated on purpose.</string>
+</resources>

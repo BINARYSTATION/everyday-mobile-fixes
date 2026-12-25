@@ -30,6 +30,7 @@ Some folders show a brand-new API in a small demo instead of a fix; the table sa
 | 14 | My coffee bill said "$5.300000000000001": prices summed as Double and glued to "$"; BigDecimal from the price text + NumberFormat.getCurrencyInstance shows "$5.30" (unit tests, UI test) | Android (Jetpack Compose) | [14-bill-total](14-bill-total) |
 | 15 | A 12-day plan sorted by title reads Day 1, Day 10, Day 11, Day 12, Day 2 ...: strings compare one character at a time; a collator with numeric collation gives Day 1 to Day 12 (RuleBasedCollator, unit tests, emulator tests) | Android (Jetpack Compose) | [15-day-order](15-day-order) |
 | 16 | Log in, press Back, and the login screen is there again: `navigate(Home)` leaves Login on the back stack; popping it on the way makes Back leave the app (Navigation Compose popUpTo, inclusive, UI tests) | Android (Jetpack Compose) | [16-pass-gate](16-pass-gate) |
+| 17 | Tap Pay twice, get two orders: a disabled button alone still lets the second tap in while the app is busy; a check where the order starts, set before `launch`, gives one order (ViewModel, StateFlow, unit tests, emulator tests with real touch events) | Android (Jetpack Compose) | [17-double-order](17-double-order) |
 
 ## Stack
 
