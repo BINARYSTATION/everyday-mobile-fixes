@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A battery that is almost empty, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF4F1E8"
+        android:fillType="evenOdd"
+        android:pathData="M30,42 L74,42 L74,66 L30,66 Z M34,46 L70,46 L70,62 L34,62 Z M76,49 L80,49 L80,59 L76,59 Z" />
+    <path
+        android:fillColor="#FFFFB020"
+        android:pathData="M37,49 L46,49 L46,59 L37,59 Z" />
+</vector>

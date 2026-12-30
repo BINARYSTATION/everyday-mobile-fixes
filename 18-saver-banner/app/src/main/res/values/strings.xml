@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saver Banner</string>
+    <string name="title">Slow app?</string>
+    <string name="subtitle">Check the phone before you blame the code.</string>
+    <string name="banner_title">Battery Saver is on</string>
+    <string name="banner_text">Frame rate may be limited.</string>
+    <string name="banner_dismiss">Got it</string>
+    <string name="status_label">Battery Saver</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="hint_on">Turn it off, then measure again.</string>
+    <string name="hint_off">Still slow? Then look at the code.</string>
+    <string name="open_settings">Battery Saver settings</string>
+    <string name="footer">Demo app. It only reads the Battery Saver switch. It does not measure speed.</string>
+</resources>
