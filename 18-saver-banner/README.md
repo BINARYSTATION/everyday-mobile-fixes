@@ -5,6 +5,10 @@ An app feels slow, so you look for the bug in the code. Sometimes the phone is j
 This small app checks the Battery Saver switch and shows a banner while it is on, so a slow run is not blamed on the
 code too early. It does not measure frames and it does not make anything faster.
 
+<img src="screenshot.png" width="270" alt="Demo app on the Android emulator with the banner: Battery Saver is on, frame rate may be limited">
+
+Screenshot: Android emulator, Battery Saver switched on.
+
 | | |
 |---|---|
 | Language / UI | Kotlin 2.2, Jetpack Compose 1.13 (BOM 2026.11.01, Material 3), one Activity |
